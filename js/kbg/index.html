@@ -1,0 +1,157 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>신길 JS타워 | 김보겸 팀장</title><meta name="description" content="신길 JS타워 김보겸 팀장. 입지, 샘플하우스 사진과 타입별 평면도를 확인하세요."><meta property="og:type" content="website"><meta property="og:title" content="신길 JS타워 | 김보겸 팀장"><meta property="og:description" content="7호선 신풍역 도보 6분 · 전 호실 복층 · 선임대 완료"><meta property="og:url" content="https://homecard.kr/js/kbg/"><meta property="og:image" content="https://homecard.kr/js/kbg/og-card-kbg.jpg?v=20261217"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="신길 JS타워 김보겸 팀장 010-8933-0758"><meta name="theme-color" content="#ffffff"><style>
+@font-face{font-family:"Pretendard Variable";font-style:normal;font-weight:100 900;font-display:swap;src:url("../assets/fonts/PretendardVariable.woff2") format("woff2")}
+:root{--ink:#1d1b19;--muted:#6f6a64;--gold:#a8834a;--gold-d:#1b2a4a;--paper:#f7f4f0;--line:#e6dfd6;--dark:#1b2a4a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:#e9e5df;color:var(--ink);font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,sans-serif;-webkit-font-smoothing:antialiased;font-synthesis:none;font-size:16px;line-height:1.6;word-break:keep-all;overflow-wrap:break-word}
+button{font:inherit}a{color:inherit}
+.page{max-width:640px;margin:auto;background:var(--paper);min-height:100svh}
+.header{border-top:4px solid var(--gold);padding:23px 22px 18px;background:#fff}
+.brandrow{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand small{display:block;color:var(--gold);font-size:11px;letter-spacing:.1em;font-weight:700;margin-bottom:7px}
+.brand strong{font-size:23px;white-space:nowrap;letter-spacing:-.035em}
+.person{text-align:right;flex-shrink:0}
+.name{font-size:23px;font-weight:800;letter-spacing:-.04em}.name span{font-size:14px;font-weight:500;margin-left:5px}
+.phone{display:block;color:var(--gold-d);font-size:21px;font-weight:800;text-decoration:none;white-space:nowrap;margin-top:5px}
+.offer{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:18px;padding:15px 12px;border-radius:10px;background:linear-gradient(135deg,#253a66,#1b2a4a);color:#fff;text-decoration:none;font-size:21px;font-weight:700;letter-spacing:-.03em;white-space:nowrap;box-shadow:0 6px 16px rgba(27,42,74,.25)}
+.offer b{font-size:30px;font-weight:800;color:#e9cf9a;margin:0 2px}.offer small{font-size:15px;font-weight:600;margin-right:3px;opacity:.9}
+.offer i{width:1px;height:26px;background:rgba(255,255,255,.5)}
+.eyebrow{color:var(--gold);font-size:12px;font-weight:700;letter-spacing:.1em}
+.intro{padding:34px 24px 25px}
+.intro h1{font-weight:700;font-size:36px;letter-spacing:-.035em;line-height:1.4;margin:12px 0}
+.intro p{font-size:16px;color:var(--muted);line-height:1.8;margin:0}
+.hero{margin:0;background:#fff}.hero img{display:block;width:100%;height:auto}
+.hero figcaption,.slide figcaption{font-size:14px;line-height:1.7;color:#67625b}
+.hero figcaption{padding:9px 18px;text-align:right;font-size:12px}
+.benefits{padding:28px 24px 34px}
+.section-title,.chapter-head h2{font-size:26px;letter-spacing:-.035em;line-height:1.45;margin:10px 0 21px}
+.benefit{display:grid;grid-template-columns:32px 1fr;gap:10px;border-top:1px solid var(--line);padding:20px 0}.benefit:last-child{padding-bottom:0}
+.number{font-size:20px;color:var(--gold);padding-top:2px}
+.benefit h3{font-size:20px;line-height:1.5;letter-spacing:-.035em;margin:0 0 4px}
+.benefit p{font-size:16px;color:var(--muted);line-height:1.75;margin:0}
+.jump{display:flex;gap:21px;overflow:auto;padding:16px 24px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:9}
+.jump a{text-decoration:none;white-space:nowrap;font-size:15px;font-weight:700}
+button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.chapter{background:#fff;padding-top:34px;border-bottom:8px solid var(--paper);scroll-margin-top:56px}
+.chapter-head{padding:0 24px 22px}.chapter-head h2{margin:8px 0}
+.chapter-head p{font-size:16px;color:var(--muted);line-height:1.8;margin:0}
+.slide{margin:0;border-top:1px solid #f1ece5}
+.slide button{display:block;width:100%;padding:0;border:0;background:#fff;cursor:zoom-in}
+.slide img{display:block;width:100%;height:auto}
+.slide figcaption{padding:10px 24px 19px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:2px;border-top:1px solid #f1ece5;background:#f1ece5}
+.grid2 .slide{border:0;background:#fff}.grid2 .slide img{aspect-ratio:1/1;object-fit:cover}.grid2 figcaption{padding:8px 14px 14px;font-size:13px}
+.facts{margin:0;padding:6px 24px 26px}
+.facts div{display:grid;grid-template-columns:92px 1fr;gap:10px;padding:11px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.6}
+.facts dt{color:var(--gold-d);font-weight:700}.facts dd{margin:0}
+.list{list-style:none;margin:0;padding:4px 24px 26px}
+.list li{padding:13px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.65;color:var(--muted)}
+.list b{display:block;color:var(--ink);font-size:17px;letter-spacing:-.03em;margin-bottom:2px}
+.tabs{display:flex;gap:8px;overflow:auto;padding:0 24px 16px;scrollbar-width:none}
+.tabs button{flex:0 0 auto;border:1px solid var(--line);background:#fff;border-radius:999px;padding:9px 16px;font-size:15px;font-weight:600;color:var(--muted);cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--gold);border-color:var(--gold);color:#fff}
+.note{font-size:12px;color:#8a857e;line-height:1.7;padding:0 24px 24px;margin:0}
+.visit{padding:4px 24px 28px}.visit p{margin:0 0 4px;font-size:16px}.visit p b{color:var(--gold-d);margin-right:8px}
+.maps{display:flex;gap:8px;margin-top:14px}.maps a{flex:1;text-align:center;border:1px solid var(--line);border-radius:8px;padding:11px 0;font-size:15px;font-weight:600;text-decoration:none}
+.contact{padding:32px 24px;background:var(--dark);color:#fff}.contact .eyebrow{color:#d8bd8a}
+.contact h2{font-size:28px;letter-spacing:-.04em;margin:12px 0 7px}
+.contact-phone{font-size:30px;font-weight:700;text-decoration:none;color:#fff;display:inline-block}
+.contact p{font-size:16px;color:#c9c3bb;line-height:1.8;margin:17px 0 0}
+.footer{padding:19px 24px 25px;color:#75716b;font-size:12px;line-height:1.9}
+.sticky{position:sticky;bottom:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:12px 14px calc(12px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-top:1px solid var(--line);z-index:10}
+.sticky a{display:flex;align-items:center;justify-content:center;height:56px;border-radius:8px;font-weight:700;font-size:17px;text-decoration:none;border:1px solid transparent}
+.sms{border-color:var(--line)!important;background:#fff}.call{color:#fff;background:var(--gold-d)}
+dialog{width:100vw;max-width:none;height:100dvh;max-height:none;border:0;padding:60px 12px 22px;background:rgba(14,12,10,.97);color:#fff;margin:0;overflow:auto}
+dialog::backdrop{background:#100e0c}
+.zoom-tools{position:fixed;inset:0 0 auto;display:flex;align-items:center;justify-content:space-between;padding:10px 16px;background:#1f1b17;z-index:2;gap:12px}.zoom-tools span{font-size:14px}
+.zoom-toggle{font-size:15px;border:1px solid #ffffff66;padding:9px 16px;background:transparent;color:#fff;border-radius:6px;cursor:pointer}
+.close{background:#ffffff24;color:#fff;border:1px solid #ffffff40;border-radius:50%;width:42px;height:42px;font-size:25px;cursor:pointer;flex:0 0 42px}
+.zoom-stage{min-height:calc(100dvh - 110px);display:flex;align-items:center;overflow:auto;width:100%;-webkit-overflow-scrolling:touch}
+.zoom-stage img{display:block;flex-shrink:0;max-width:100%;max-height:calc(100dvh - 140px);margin:auto;cursor:zoom-in;touch-action:pan-x pan-y pinch-zoom}
+.zoom-stage.enlarged{display:block}.zoom-stage.enlarged img{width:max(100%,1100px);max-width:none;max-height:none;height:auto;margin:0;cursor:zoom-out}
+.zoom-help{text-align:center;font-size:13px;color:#c2bcb4;margin:14px 0 0}
+@media(min-width:600px){.intro h1{font-size:42px}.brand strong{font-size:26px}.header{padding:25px 28px}.intro,.benefits{padding-left:32px;padding-right:32px}}
+@media(max-width:400px){.header{padding-left:16px;padding-right:16px}.brandrow{gap:10px}.brand strong{font-size:20px}.name{font-size:21px}.name span{font-size:12px}.phone{font-size:19px}.intro h1{font-size:33px}.offer{font-size:18px;gap:12px}.offer b{font-size:26px}.intro,.benefits{padding-left:20px;padding-right:20px}}
+@media(max-width:350px){.brandrow{flex-wrap:wrap;align-items:flex-start}.person{margin-left:auto}.intro h1{font-size:29px}.section-title,.chapter-head h2{font-size:24px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body><main class="page">
+<header class="header"><div class="brandrow"><div class="brand"><small>SINGIL JS TOWER</small><strong>신길 JS타워</strong></div><div class="person"><div class="name">김보겸<span>팀장</span></div><a class="phone" href="tel:01089330758">010-8933-0758</a></div></div><a class="offer" href="tel:01089330758" aria-label="분양 문의 전화"><span>전 호실 <b>복층</b></span><i aria-hidden="true"></i><span><b>선임대</b> 완료</span></a></header>
+
+<section class="intro"><div class="eyebrow">SINPUNG STATION 6 MIN</div><h1>신풍역 도보 6분,<br>전 호실 복층 오피스텔.</h1><p>준공과 선임대를 마쳐<br>잔금 후 바로 임대수익이 시작됩니다.</p></section>
+<figure class="hero"><img src="../assets/hero.webp" alt="신길 JS타워 외관 투시도" width="850" height="934" fetchpriority="high"><figcaption>* 이해를 돕기 위한 CG로 실제와 다를 수 있습니다.</figcaption></figure>
+
+<section class="benefits"><div class="eyebrow">WHY JS TOWER</div><h2 class="section-title">신길 JS타워를 선택하는 이유</h2>
+<article class="benefit"><span class="number">01</span><div><h3>선임대 완료, 바로 임대수익</h3><p>준공과 선임대를 마친 상품입니다. 소유권 이전 때 임대차 계약을 승계해 잔금 후 바로 임대수익이 생깁니다.</p></div></article>
+<article class="benefit"><span class="number">02</span><div><h3>7호선 신풍역 도보 6분</h3><p>여의도 10~15분, 가산·구로디지털단지 지하철 3정거장. 신안산선 신풍역(예정)도 계획돼 있습니다.</p></div></article>
+<article class="benefit"><span class="number">03</span><div><h3>전 호실 복층 · 빌트인 풀옵션</h3><p>시스템에어컨·냉장고·세탁기·인덕션·전자레인지를 무상으로 제공합니다.</p></div></article>
+<article class="benefit"><span class="number">04</span><div><h3>계약금 10% · 중도금 없음</h3><p>계약금 10%, 잔금 90%로 납부 구조가 단순합니다.</p></div></article>
+</section>
+
+<nav class="jump" aria-label="내용 바로가기"><a href="#location">입지·개요</a><a href="#sample">샘플하우스</a><a href="#plans">평면도</a><a href="#contact">상담·오시는 길</a></nav>
+
+<section class="chapter" id="location"><div class="chapter-head"><div class="eyebrow">LOCATION &amp; OVERVIEW</div><h2>업무지구와 신길뉴타운을<br>잇는 입지</h2><p>입지와 사업개요를 한눈에 확인하세요.<br>자료를 누르면 크게 볼 수 있습니다.</p></div>
+<figure class="slide"><button type="button" aria-label="입지환경 확대"><img src="../assets/location.webp" alt="신길 JS타워 입지환경 (여의도 업무지구, 신길뉴타운, 7호선 신풍역)" loading="lazy" width="1100" height="589"></button><figcaption>서남권 주요 업무지구와 신길뉴타운 생활권의 중심</figcaption></figure>
+<figure class="slide"><button type="button" aria-label="교통환경 확대"><img src="../assets/traffic.webp" alt="신길 JS타워 교통환경 (7호선 신풍역, 신안산선 예정, 버스정류장)" loading="lazy" width="1100" height="589"></button><figcaption>여의도 10~15분, 가산·구로 지하철 3정거장</figcaption></figure>
+<figure class="slide"><button type="button" aria-label="주변 재개발 현황 확대"><img src="../assets/newtown.webp" alt="신길뉴타운 주변 재개발 현황" loading="lazy" width="1100" height="589"></button><figcaption>신길뉴타운 생활권과 주변 정비사업</figcaption></figure>
+<figure class="slide"><button type="button" aria-label="배후 임차 수요 확대"><img src="../assets/demand.webp" alt="여의도·영등포, 구로·가산 업무권역 배후 임차 수요" loading="lazy" width="1100" height="589"></button><figcaption>여의도·영등포, 구로·가산 업무권역의 배후 수요</figcaption></figure>
+<figure class="slide"><button type="button" aria-label="임대 수익 구조 확대"><img src="../assets/rent.webp" alt="선임대·임대차 계약 승계·실질 수익률" loading="lazy" width="1100" height="589"></button><figcaption>선임대 완료, 소유권 이전 때 임대차 계약 승계</figcaption></figure>
+<figure class="slide"><button type="button" aria-label="조감도 확대"><img src="../assets/aerial.webp" alt="신길 JS타워 조감도" loading="lazy" width="1100" height="470"></button><figcaption>신길 JS타워 조감도</figcaption></figure>
+<dl class="facts">
+<div><dt>대지위치</dt><dd>서울특별시 영등포구 신길동 236 일원</dd></div>
+<div><dt>건축규모</dt><dd>지하 5층 ~ 지상 14층<br>오피스텔 150실 (지상 4~14층)</dd></div>
+<div><dt>타입</dt><dd>전용 18㎡ 44실 · 29㎡ 106실<br>전 호실 복층</dd></div>
+<div><dt>주차</dt><dd>총 112대 (기계식 76대 · 자주식 36대)</dd></div>
+<div><dt>분양가</dt><dd>18타입 2억 4,000만 ~ 2억 6,500만원<br>29타입 3억 3,500만 ~ 3억 6,500만원<br>(부가세 별도)</dd></div>
+<div><dt>납부조건</dt><dd>계약금 10% · 잔금 90%</dd></div>
+</dl></section>
+
+<section class="chapter" id="sample"><div class="chapter-head"><div class="eyebrow">SAMPLE HOUSE</div><h2>샘플하우스로 보는<br>복층 공간</h2><p>608호(29타입)와 413호(18타입) 실제 사진입니다.</p></div>
+<figure class="slide"><button type="button" aria-label="29타입 거실 확대"><img src="../assets/s29-living.webp" alt="29타입 샘플하우스 거실" loading="lazy" width="1100" height="619"></button><figcaption>29타입 · 거실</figcaption></figure>
+<div class="grid2">
+<figure class="slide"><button type="button" aria-label="29타입 주방 확대"><img src="../assets/s29-kitchen.webp" alt="29타입 주방" loading="lazy" width="1100" height="619"></button><figcaption>29타입 · 주방</figcaption></figure>
+<figure class="slide"><button type="button" aria-label="29타입 방 확대"><img src="../assets/s29-study.webp" alt="29타입 방" loading="lazy" width="1100" height="619"></button><figcaption>29타입 · 방</figcaption></figure>
+<figure class="slide"><button type="button" aria-label="29타입 복층 확대"><img src="../assets/s29-loft.webp" alt="29타입 복층" loading="lazy" width="1100" height="619"></button><figcaption>29타입 · 복층</figcaption></figure>
+<figure class="slide"><button type="button" aria-label="29타입 욕실 확대"><img src="../assets/s29-bath.webp" alt="29타입 욕실" loading="lazy" width="1100" height="619"></button><figcaption>29타입 · 욕실</figcaption></figure>
+</div>
+<figure class="slide"><button type="button" aria-label="18타입 복층 확대"><img src="../assets/s18-loft.webp" alt="18타입 샘플하우스 복층 전경" loading="lazy" width="1100" height="619"></button><figcaption>18타입 · 복층 전경</figcaption></figure>
+<div class="grid2">
+<figure class="slide"><button type="button" aria-label="18타입 거실 확대"><img src="../assets/s18-living.webp" alt="18타입 거실" loading="lazy" width="1100" height="619"></button><figcaption>18타입 · 거실</figcaption></figure>
+<figure class="slide"><button type="button" aria-label="18타입 주방 확대"><img src="../assets/s18-kitchen.webp" alt="18타입 주방" loading="lazy" width="1100" height="619"></button><figcaption>18타입 · 주방</figcaption></figure>
+<figure class="slide"><button type="button" aria-label="18타입 복층 침실 확대"><img src="../assets/s18-bed.webp" alt="18타입 복층 침실" loading="lazy" width="1100" height="619"></button><figcaption>18타입 · 복층 침실</figcaption></figure>
+<figure class="slide"><button type="button" aria-label="18타입 욕실 확대"><img src="../assets/s18-bath.webp" alt="18타입 욕실" loading="lazy" width="1100" height="619"></button><figcaption>18타입 · 욕실</figcaption></figure>
+</div>
+<ul class="list"><li><b>빌트인 풀옵션 무상 제공</b>시스템에어컨, 냉장고, 세탁기, 인덕션, 전자레인지, 공기순환기, 비디오폰, 욕실폰</li></ul>
+</section>
+
+<section class="chapter" id="plans"><div class="chapter-head"><div class="eyebrow">UNIT PLAN</div><h2>타입별 평면을 살펴보세요</h2><p>타입을 고르고, 평면도를 누르면 확대됩니다.</p></div>
+<div class="tabs" role="tablist" aria-label="평면 타입">
+<button type="button" role="tab" aria-selected="true" data-src="../assets/floors.webp" data-alt="층별 호실 배치">층별 배치</button><button type="button" role="tab" aria-selected="false" data-src="../assets/plan-18.webp" data-alt="18타입 평면도">18타입</button><button type="button" role="tab" aria-selected="false" data-src="../assets/type-18.webp" data-alt="18타입 복층 구조">18타입 복층</button><button type="button" role="tab" aria-selected="false" data-src="../assets/plan-29.webp" data-alt="29타입 평면도">29타입</button><button type="button" role="tab" aria-selected="false" data-src="../assets/type-29.webp" data-alt="29타입 복층 구조">29타입 복층</button>
+</div>
+<figure class="slide" id="planView"><button type="button" aria-label="평면도 확대"><img src="../assets/floors.webp" alt="층별 호실 배치" loading="lazy"></button><figcaption>층별 호실 배치</figcaption></figure>
+<dl class="facts">
+<div><dt>18타입</dt><dd>전용 18.57㎡ · 계약 43.31㎡<br>복층 5.94㎡(서비스면적) · 44실</dd></div>
+<div><dt>29타입</dt><dd>전용 29.50㎡ · 계약 67.59㎡<br>복층 10.35㎡(서비스면적) · 106실</dd></div>
+</dl>
+<p class="note">※ 남은 호실과 호실별 금액은 상담 시 확인해 주세요. 본 페이지의 CG·사진 등 이미지는 이해를 돕기 위한 것으로 실제와 차이가 있을 수 있습니다.</p>
+</section>
+
+<section class="chapter" id="visit"><div class="chapter-head"><div class="eyebrow">LOCATION MAP</div><h2>오시는 길</h2></div>
+<div class="visit"><p><b>현장</b>서울시 영등포구 신길동 236</p><p><b>교통</b>7호선 신풍역 도보 6분</p><p><b>방문</b>전화로 예약하시면 위치·주차를 안내해 드립니다.</p>
+<div class="maps"><a href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EC%98%81%EB%93%B1%ED%8F%AC%EA%B5%AC%20%EC%8B%A0%EA%B8%B8%EB%8F%99%20236" target="_blank" rel="noopener">네이버 지도</a><a href="https://map.kakao.com/?q=%EC%84%9C%EC%9A%B8%20%EC%98%81%EB%93%B1%ED%8F%AC%EA%B5%AC%20%EC%8B%A0%EA%B8%B8%EB%8F%99%20236" target="_blank" rel="noopener">카카오맵</a></div></div>
+</section>
+
+<section class="contact" id="contact"><div class="eyebrow">PRIVATE CONSULTATION</div><h2>김보겸 팀장</h2><a class="contact-phone" href="tel:01089330758">010-8933-0758</a><p>방문 예약, 남은 호실과 호실별 임대 조건은<br>전화 또는 문자로 편하게 문의해 주세요.</p></section>
+<footer class="footer">본 페이지는 신길 JS타워 상담을 위한 모바일 안내 페이지입니다.<br>이미지는 이해를 돕기 위한 자료로 실제와 다를 수 있습니다.<br>분양 조건은 상담 시 확인해 주세요.</footer>
+<div class="sticky"><a class="sms" href="sms:01089330758">문자하기</a><a class="call" href="tel:01089330758">전화하기</a></div>
+</main>
+<dialog aria-label="안내자료 확대 보기"><div class="zoom-tools"><span>자료 확대 보기</span><button type="button" class="zoom-toggle" aria-pressed="false">더 크게 ＋</button><button class="close" aria-label="확대 보기 닫기" type="button">×</button></div><div class="zoom-stage"><img alt=""></div><p class="zoom-help">‘더 크게’를 누르면 원본 크기로 확대됩니다. 좌우로 움직여 확인하세요.</p></dialog>
+<script>
+const viewer=document.querySelector('dialog'),large=viewer.querySelector('img'),stage=viewer.querySelector('.zoom-stage'),zoom=viewer.querySelector('.zoom-toggle');
+let previousOverflow='';
+function resetZoom(){stage.classList.remove('enlarged');zoom.textContent='더 크게 ＋';zoom.setAttribute('aria-pressed','false');stage.scrollTo(0,0);}
+function toggleZoom(){const on=stage.classList.toggle('enlarged');zoom.textContent=on?'화면에 맞춤 －':'더 크게 ＋';zoom.setAttribute('aria-pressed',String(on));stage.scrollTo(0,0);}
+document.querySelectorAll('.slide button').forEach(b=>b.addEventListener('click',()=>{const i=b.querySelector('img');large.src=i.src;large.alt=i.alt;resetZoom();previousOverflow=document.body.style.overflow;viewer.showModal();document.body.style.overflow='hidden';}));
+zoom.addEventListener('click',toggleZoom);large.addEventListener('click',toggleZoom);
+viewer.querySelector('.close').addEventListener('click',()=>viewer.close());viewer.addEventListener('click',e=>{if(e.target===viewer)viewer.close();});viewer.addEventListener('close',()=>{document.body.style.overflow=previousOverflow;large.removeAttribute('src');resetZoom();});
+const planImg=document.querySelector('#planView img'),planCap=document.querySelector('#planView figcaption');
+document.querySelectorAll('.tabs button').forEach(t=>t.addEventListener('click',()=>{document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-selected','false'));t.setAttribute('aria-selected','true');planImg.src=t.dataset.src;planImg.alt=t.dataset.alt;planCap.textContent=t.dataset.alt;}));
+</script></body></html>
